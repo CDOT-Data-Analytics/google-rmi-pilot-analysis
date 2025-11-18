@@ -1,0 +1,4 @@
+detector_name,actual_count,expected_count,delivery_rate,missing_records,detector_short
+I-25 189.45 NB : 1.2 mi N of Castle Pines Pkwy RWS,70608,86400.0,81.7,15792,I-25 189.45 NB
+I-70 250.50 EB : 0.4 mi W of El Rancho Evergreen,86295,86400.0,99.9,105,I-70 250.50 EB
+I-70 253.60 WB : 0.1 mi E of Genesee Park,64124,86400.0,74.2,22276,I-70 253.60 WB

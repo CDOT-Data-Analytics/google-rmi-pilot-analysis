@@ -1,0 +1,6 @@
+segment_id,actual_count,expected_count,delivery_rate,missing_records
+gis-routes-025a-01890-01895,21346,21600.0,98.8,254
+gis-routes-025a-01895-01900,21344,21600.0,98.8,256
+gis-routes-070a-02500-02505,21344,21600.0,98.8,256
+gis-routes-070a-02505-02510,21344,21600.0,98.8,256
+gis-routes-070a-02515-02520,21345,21600.0,98.8,255
