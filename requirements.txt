@@ -1,0 +1,20 @@
+# Core Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# BigQuery Integration
+google-cloud-bigquery>=3.10.0
+pandas-gbq>=0.19.0
+db-dtypes>=1.1.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Timezone Support
+pytz>=2023.3
+
+# Jupyter Notebook Support
+jupyter>=1.0.0
+ipykernel>=6.22.0
+notebook>=6.5.0
